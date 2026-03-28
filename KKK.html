@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maths with Gunajit - Complete Formula Bank</title>
+    <style>
+        :root { --primary: #1a2a6c; --accent: #f39c12; --bg: #f8f9fa; --text: #333; }
+        body { font-family: 'Segoe UI', sans-serif; line-height: 1.6; margin: 0; background: var(--bg); color: var(--text); scroll-behavior: smooth; }
+        header { background: linear-gradient(to right, #1a2a6c, #b21f1f, #fdbb2d); color: white; padding: 40px 20px; text-align: center; }
+        
+        /* Search Bar Style */
+        .search-container { margin: 20px auto; max-width: 1100px; padding: 0 20px; }
+        #formulaSearch { width: 100%; padding: 15px; border-radius: 8px; border: 2px solid var(--primary); font-size: 1rem; box-sizing: border-box; }
+
+        nav { background: #222; position: sticky; top: 0; display: flex; justify-content: center; padding: 10px; gap: 10px; flex-wrap: wrap; z-index: 1000; }
+        nav a { color: white; text-decoration: none; font-size: 0.9rem; padding: 8px 12px; border-radius: 5px; background: rgba(255,255,255,0.1); }
+        nav a:hover { background: var(--accent); }
+        .container { max-width: 1100px; margin: 20px auto; padding: 20px; }
+        .section-card { background: white; border-radius: 12px; padding: 25px; margin-bottom: 30px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); border-top: 5px solid var(--primary); }
+        h2 { color: var(--primary); border-bottom: 2px solid #eee; padding-bottom: 10px; }
+        h3 { color: #b21f1f; margin-top: 25px; font-size: 1.1rem; text-transform: uppercase; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 15px; }
+        .formula { background: #fffcf5; border: 1px solid #ffeeba; padding: 12px; border-radius: 8px; }
+        .name { font-weight: bold; color: #555; display: block; margin-bottom: 5px; font-size: 0.9rem; }
+        code { display: block; font-family: 'Courier New', monospace; font-size: 1.1rem; color: #222; background: #eee; padding: 8px; border-radius: 4px; overflow-x: auto; }
+        footer { text-align: center; padding: 40px; background: #222; color: #888; margin-top: 50px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Maths with Gunajit</h1>
+    <p>Comprehensive Laws & Formulas Library</p>
+</header>
+
+<div class="search-container">
+    <input type="text" id="formulaSearch" onkeyup="searchFormula()" placeholder="Search for formulas (e.g. Algebra, Sine, Volume)...">
+</div>
+
+<nav>
+    <a href="#algebra">Algebra</a>
+    <a href="#trig">Trigonometry</a>
+    <a href="#calculus">Calculus</a>
+    <a href="#geometry">Geometry</a>
+    <a href="#logs">Logs & Series</a>
+</nav>
+
+<div class="container">
+
+    <section id="algebra"
+      class="section-card">
+        <h2>1. Algebra & Polynomials</h2>
+        <div class="grid">
+            <div class="formula"><span class="name">Binomial Expansion</span><code>(a+b)^n = Σ (nCk) a^(n-k) b^k</code></div>
+            <div class="formula"><span class="name">Difference of Cubes</span><code>a³ - b³ = (a-b)(a² + ab + b²)</code></div>
+            <div class="formula"><span class="name">Sum of Cubes</span><code>a³ + b³ = (a+b)(a² - ab + b²)</code></div>
+            <div class="formula"><span class="name">Exponent Law: Product</span><code>a^m * a^n = a^(m+n)</code></div>
+            <div class="formula"><span class="name">Exponent Law: Power</span><code>(a^m)^n = a^(mn)</code></div>
+            <div class="formula"><span class="name">Quadratic Formula</span><code>x = [-b ± √(b² - 4ac)] / 2a</code></div>
+            <div class="formula"><span class="name">(a + b)²</span><code>a² + 2ab + b²</code></div>
+<div class="formula"><span class="name">(a - b)²</span><code>a² - 2ab + b²</code></div>
+<div class="formula"><span class="name">a² - b²</span><code>(a - b)(a + b)</code></div>
+<div class="formula"><span class="name">(a + b + c)²</span><code>a² + b² + c² + 2ab + 2bc + 2ca</code></div>
+<div class="formula"><span class="name">a² + b²</span><code>(a + b)² - 2ab</code></div>
+
+<div class="formula"><span class="name">(a + b)³</span><code>a³ + 3a²b + 3ab² + b³</code></div>
+<div class="formula"><span class="name">(a - b)³</span><code>a³ - 3a²b + 3ab² - b³</code></div>
+<div class="formula"><span class="name">a³ + b³</span><code>(a + b)(a² - ab + b²)</code></div>
+<div class="formula"><span class="name">a³ - b³</span><code>(a - b)(a² + ab + b²)</code></div>
+<div class="formula"><span class="name">a³ + b³ + c³ - 3abc</span><code>(a+b+c)(a²+b²+c²-ab-bc-ca)</code></div>
+
+<div class="formula"><span class="name">a^m * a^n</span><code>a^(m+n)</code></div>
+<div class="formula"><span class="name">a^m / a^n</span><code>a^(m-n)</code></div>
+<div class="formula"><span class="name">(a^m)^n</span><code>a^(mn)</code></div>
+<div class="formula"><span class="name">(ab)^n</span><code>a^n * b^n</code></div>
+<div class="formula"><span class="name">a^(-n)</span><code>1 / a^n</code></div>
+
+<div class="formula"><span class="name">log(mn)</span><code>log m + log n</code></div>
+<div class="formula"><span class="name">log(m/n)</span><code>log m - log n</code></div>
+<div class="formula"><span class="name">log(m^n)</span><code>n log m</code></div>
+<div class="formula"><span class="name">log_b(a)</span><code>log_c(a) / log_c(b)</code></div>
+<div class="formula"><span class="name">log_a(a)</span><code>1</code></div>
+
+<div class="formula"><span class="name">Quadratic Roots</span><code>x = [-b ± √(b² - 4ac)] / 2a</code></div>
+<div class="formula"><span class="name">Sum of Roots (α+β)</span><code>-b / a</code></div>
+<div class="formula"><span class="name">Product of Roots (αβ)</span><code>c / a</code></div>
+<div class="formula"><span class="name">Discriminant (D)</span><code>b² - 4ac</code></div>
+
+<div class="formula"><span class="name">AP: nth term</span><code>a + (n-1)d</code></div>
+<div class="formula"><span class="name">AP: Sum (Sn)</span><code>n/2 [2a + (n-1)d]</code></div>
+<div class="formula"><span class="name">GP: nth term</span><code>a * r^(n-1)</code></div>
+<div class="formula"><span class="name">GP: Sum (Sn)</span><code>a(r^n - 1) / (r - 1)</code></div>
+<div class="formula"><span class="name">Infinite GP Sum</span><code>a / (1 - r)  [|r|<1]</code></div>
+<div class="formula"><span class="name">Sum of first n natural nos.</span><code>n(n + 1) / 2</code></div>
+        </div>
+    </section>
+
+    <section id="trig" class="section-card">
+        <h2>2. Trigonometry</h2>
+        <h3>Fundamental Identities
+             <div class="grid">
+            <div class="formula"><span class="name">Pythagorean 1</span><code>sin²θ + cos²θ = 1</code></div>
+            <div class="formula"><span class="name">Pythagorean 2</span><code>1 + tan²θ = sec²θ</code></div>
+            <div class="formula"><span class="name">Pythagorean 3</span><code>1 + cot²θ = cosec²θ</code></div>
+        </div>
+        <h3>Addition & Double Angle</h3>
+        <div class="grid">
+            <div class="formula"><span class="name">sin(A ± B)</span><code>sinA cosB ± cosA sinB</code></div>
+            <div class="formula"><span class="name">cos(A ± B)</span><code>cosA cosB ∓ sinA sinB</code></div>
+            <div class="formula"><span class="name">sin(2θ)</span><code>2 sinθ cosθ</code></div>
+            <div class="formula"><span class="name">cos(2θ)</span><code>cos²θ - sin²θ = 2cos²θ - 1</code></div>
+            <div class="formula"><span class="name">sin θ</span><code>Opposite / Hypotenuse</code></div>
+<div class="formula"><span class="name">cos θ</span><code>Adjacent / Hypotenuse</code></div>
+<div class="formula"><span class="name">tan θ</span><code>sin θ / cos θ</code></div>
+<div class="formula"><span class="name">cosec θ</span><code>1 / sin θ</code></div>
+<div class="formula"><span class="name">sec θ</span><code>1 / cos θ</code></div>
+<div class="formula"><span class="name">cot θ</span><code>1 / tan θ</code></div>
+
+<div class="formula"><span class="name">Identity 1</span><code>sin²θ + cos²θ = 1</code></div>
+<div class="formula"><span class="name">Identity 2</span><code>1 + tan²θ = sec²θ</code></div>
+<div class="formula"><span class="name">Identity 3</span><code>1 + cot²θ = cosec²θ</code></div>
+
+<div class="formula"><span class="name">sin(A + B)</span><code>sinA cosB + cosA sinB</code></div>
+<div class="formula"><span class="name">sin(A - B)</span><code>sinA cosB - cosA sinB</code></div>
+<div class="formula"><span class="name">cos(A + B)</span><code>cosA cosB - sinA sinB</code></div>
+<div class="formula"><span class="name">cos(A - B)</span><code>cosA cosB + sinA sinB</code></div>
+<div class="formula"><span class="name">tan(A + B)</span><code>(tanA + tanB) / (1 - tanA tanB)</code></div>
+<div class="formula"><span class="name">tan(A - B)</span><code>(tanA - tanB) / (1 + tanA tanB)</code></div>
+
+<div class="formula"><span class="name">sin 2θ</span><code>2 sinθ cosθ</code></div>
+<div class="formula"><span class="name">cos 2θ (Basic)</span><code>cos²θ - sin²θ</code></div>
+<div class="formula"><span class="name">cos 2θ (In terms of cos)</span><code>2cos²θ - 1</code></div>
+<div class="formula"><span class="name">cos 2θ (In terms of sin)</span><code>1 - 2sin²θ</code></div>
+<div class="formula"><span class="name">tan 2θ</span><code>(2 tanθ) / (1 - tan²θ)</code></div>
+
+<div class="formula"><span class="name">2 sinA cosB</span><code>sin(A+B) + sin(A-B)</code></div>
+<div class="formula"><span class="name">2 cosA sinB</span><code>sin(A+B) - sin(A-B)</code></div>
+<div class="formula"><span class="name">2 cosA cosB</span><code>cos(A+B) + cos(A-B)</code></div>
+<div class="formula"><span class="name">2 sinA sinB</span><code>cos(A-B) - cos(A+B)</code></div>
+
+<div class="formula"><span class="name">sinC + sinD</span><code>2 sin((C+D)/2) cos((C-D)/2)</code></div>
+<div class="formula"><span class="name">sinC - sinD</span><code>2 cos((C+D)/2) sin((C-D)/2)</code></div>
+<div class="formula"><span class="name">cosC + cosD</span><code>2 cos((C+D)/2) cos((C-D)/2)</code></div>
+<div class="formula"><span class="name">cosC - cosD</span><code>2 sin((C+D)/2) sin((D-C)/2)</code></div>
+
+<div class="formula"><span class="name">sin 3θ</span><code>3 sinθ - 4 sin³θ</code></div>
+<div class="formula"><span class="name">cos 3θ</span><code>4 cos³θ - 3 cosθ</code></div>
+        </div>
+    </section>
+
+    <section id="calculus" class="section-card">
+        <h2>3. Calculus (Differential & Integral)</h2>
+        <h3>Derivatives</h3>
+        <div class="grid">
+            <div class="formula"><span class="name">Product Rule</span><code>(uv)' = u'v + uv'</code></div>
+            <div class="formula"><span class="name">Quotient Rule</span><code>(u/v)' = (u'v - uv') / v²</code></div>
+            <div class="formula"><span class="name">Power Rule</span><code>d/dx (xⁿ) = n xⁿ⁻¹</code></div>
+<div class="formula"><span class="name">Constant Rule</span><code>d/dx (c) = 0</code></div>
+<div class="formula"><span class="name">Exponential Rule</span><code>d/dx (eˣ) = eˣ</code></div>
+<div class="formula"><span class="name">Logarithmic Rule</span><code>d/dx (ln x) = 1/x</code></div>
+<div class="formula"><span class="name">General Exponential</span><code>d/dx (aˣ) = aˣ ln a</code></div>
+
+<div class="formula"><span class="name">Derivative of sin x</span><code>cos x</code></div>
+<div class="formula"><span class="name">Derivative of cos x</span><code>-sin x</code></div>
+<div class="formula"><span class="name">Derivative of tan x</span><code>sec² x</code></div>
+<div class="formula"><span class="name">Derivative of cot x</span><code>-cosec² x</code></div>
+<div class="formula"><span class="name">Derivative of sec x</span><code>sec x tan x</code></div>
+<div class="formula"><span class="name">Derivative of cosec x</span><code>-cosec x cot x</code></div>
+
+<div class="formula"><span class="name">Product Rule</span><code>d/dx (uv) = u(dv/dx) + v(du/dx)</code></div>
+<div class="formula"><span class="name">Quotient Rule</span><code>d/dx (u/v) = [v(du/dx) - u(dv/dx)] / v²</code></div>
+<div class="formula"><span class="name">Chain Rule</span><code>dy/dx = (dy/du) * (du/dx)</code></div>
+<div class="formula"><span class="name">Derivative of logₐx</span><code>1 / (x ln a)</code></div>
+            <div class="formula"><span class="name">Chain Rule</span><code>dy/dx = (dy/du) * (du/dx)</code></div>
+            <div class="formula"><span class="name">d/dx [sin x]</span><code>cos x</code></div>
+            <div class="formula"><span class="name">d/dx [e^x]</span><code>e^x</code></div>
+        </div>
+        <h3>Integrals</h3>
+        <div class="grid">
+            <div class="formula"><span class="name">∫ (1/x) dx</span><code>ln|x| + C</code></div>
+            <div class="formula"><span class="name">∫ sin x dx</span><code>-cos x + C</code></div>
+            <div class="formula"><span class="name">Power Rule</span><code>∫ xⁿ dx = (xⁿ⁺¹) / (n+1) + C</code></div>
+<div class="formula"><span class="name">Integration of Constant</span><code>∫ k dx = kx + C</code></div>
+<div class="formula"><span class="name">Exponential Rule</span><code>∫ eˣ dx = eˣ + C</code></div>
+<div class="formula"><span class="name">Reciprocal Rule</span><code>∫ (1/x) dx = ln|x| + C</code></div>
+<div class="formula"><span class="name">General Exponential</span><code>∫ aˣ dx = (aˣ) / (ln a) + C</code></div>
+
+<div class="formula"><span class="name">Integral of sin x</span><code>-cos x + C</code></div>
+<div class="formula"><span class="name">Integral of cos x</span><code>sin x + C</code></div>
+<div class="formula"><span class="name">Integral of sec² x</span><code>tan x + C</code></div>
+<div class="formula"><span class="name">Integral of cosec² x</span><code>-cot x + C</code></div>
+<div class="formula"><span class="name">Integral of sec x tan x</span><code>sec x + C</code></div>
+<div class="formula"><span class="name">Integral of cosec x cot x</span><code>-cosec x + C</code></div>
+
+<div class="formula"><span class="name">Integral of tan x</span><code>ln|sec x| + C</code></div>
+<div class="formula"><span class="name">Integral of cot x</span><code>ln|sin x| + C</code></div>
+<div class="formula"><span class="name">Integration by Parts</span><code>∫ uv dx = u∫v dx - ∫[u'(∫v dx)] dx</code></div>
+<div class="formula"><span class="name">Inverse Sin Form</span><code>∫ 1/√(1-x²) dx = sin⁻¹x + C</code></div>
+            <div class="formula"><span class="name">Integration by Parts</span><code>∫ u dv = uv - ∫ v du</code></div>
+        </div>
+    </section>
+
+    <section id="geometry" class="section-card">
+        <h2>4. Geometry & Mensuration</h2>
+        <div class="grid">
+          <div class="formula"><span class="name">Area of Triangle (Hero's)</span><code>√[s(s-a)(s-b)(s-c)]</code></div>
+            <div class="formula"><span class="name">Surface Area (Sphere)</span><code>4πr²</code></div>
+            <div class="formula"><span class="name">Volume (Cone)</span><code>(1/3)πr²h</code></div>
+            <div class="formula"><span class="name">Area of Square</span><code>Side² (a²)</code></div>
+<div class="formula"><span class="name">Perimeter of Square</span><code>4 * Side (4a)</code></div>
+<div class="formula"><span class="name">Area of Rectangle</span><code>Length * Width (l * w)</code></div>
+<div class="formula"><span class="name">Perimeter of Rectangle</span><code>2(l + w)</code></div>
+<div class="formula"><span class="name">Area of Triangle (General)</span><code>1/2 * base * height</code></div>
+<div class="formula"><span class="name">Heron's Formula</span><code>√[s(s-a)(s-b)(s-c)]</code></div>
+<div class="formula"><span class="name">Area of Equilateral Triangle</span><code>(√3/4) * Side²</code></div>
+<div class="formula"><span class="name">Area of Circle</span><code>πr²</code></div>
+<div class="formula"><span class="name">Circumference of Circle</span><code>2πr</code></div>
+<div class="formula"><span class="name">Area of Parallelogram</span><code>Base * Height</code></div>
+<div class="formula"><span class="name">Area of Rhombus</span><code>1/2 * d1 * d2</code></div>
+<div class="formula"><span class="name">Area of Trapezium</span><code>1/2 * (a+b) * h</code></div>
+<div class="formula"><span class="name">Pythagoras Theorem</span><code>a² + b² = c²</code></div>
+<div class="formula"><span class="name">Length of Arc</span><code>(θ/360) * 2πr</code></div>
+<div class="formula"><span class="name">Area of Sector</span><code>(θ/360) * πr²</code></div>
+
+<div class="formula"><span class="name">Volume of Cube</span><code>Side³ (a³)</code></div>
+<div class="formula"><span class="name">TSA of Cube</span><code>6a²</code></div>
+<div class="formula"><span class="name">Volume of Cuboid</span><code>l * b * h</code></div>
+<div class="formula"><span class="name">TSA of Cuboid</span><code>2(lb + bh + hl)</code></div>
+<div class="formula"><span class="name">Volume of Cylinder</span><code>πr²h</code></div>
+<div class="formula"><span class="name">CSA of Cylinder</span><code>2πrh</code></div>
+<div class="formula"><span class="name">TSA of Cylinder</span><code>2πr(r + h)</code></div>
+<div class="formula"><span class="name">Volume of Cone</span><code>1/3 * πr²h</code></div>
+<div class="formula"><span class="name">CSA of Cone (Slant Height)</span><code>πrl</code></div>
+<div class="formula"><span class="name">Slant Height of Cone (l)</span><code>√(r² + h²)</code></div>
+<div class="formula"><span class="name">Volume of Sphere</span><code>4/3 * πr³</code></div>
+<div class="formula"><span class="name">Surface Area of Sphere</span><code>4πr²</code></div>
+<div class="formula"><span class="name">Volume of Hemisphere</span><code>2/3 * πr³</code></div>
+<div class="formula"><span class="name">TSA of Hemisphere</span><code>3πr²</code></div>
+<div class="formula"><span class="name">Euler's Formula (Faces/Edges)</span><code>F + V - E = 2</code></div>
+            <div class="formula"><span class="name">Distance Formula</span><code>d = √[(x₂-x₁)² + (y₂-y₁)²]</code></div>
+            <div class="formula"><span class="name">Circle Circumference</span><code>2πr</code></div>
+        </div>
+    </section>
+
+    <section id="logs" class="section-card">
+        <h2>5. Logarithms & Series</h2>
+        <div class="grid">
+            <div class="formula"><span class="name">Log Product</span><code>log(xy) = log x + log y</code></div>
+            <div class="formula"><span class="name">Log Change of Base</span><code>log_b(a) = log_c(a) / log_c(b)</code></div>
+            <div class="formula"><span class="name">Product Rule</span><code>log_b(mn) = log_b(m) + log_b(n)</code></div>
+<div class="formula"><span class="name">Quotient Rule</span><code>log_b(m/n) = log_b(m) - log_b(n)</code></div>
+<div class="formula"><span class="name">Power Rule</span><code>log_b(m^p) = p * log_b(m)</code></div>
+<div class="formula"><span class="name">Change of Base</span><code>log_b(a) = log_c(a) / log_c(b)</code></div>
+<div class="formula"><span class="name">Base Switch Rule</span><code>log_b(a) = 1 / log_a(b)</code></div>
+
+     <div class="formula"><span class="name">Log of 1</span><code>log_b(1) = 0</code></div>
+<div class="formula"><span class="name">Log of Base</span><code>log_b(b) = 1</code></div>
+<div class="formula"><span class="name">Exponent of Log</span><code>b^(log_b(x)) = x</code></div>
+<div class="formula"><span class="name">Log of Exponent</span><code>log_b(b^x) = x</code></div>
+<div class="formula"><span class="name">Natural Log (ln)</span><code>log_e(x) = ln x</code></div>
+
+<div class="formula"><span class="name">Common Log</span><code>log_10(x) = log x</code></div>
+<div class="formula"><span class="name">ln to log conversion</span><code>ln x = 2.303 * log_10(x)</code></div>
+<div class="formula"><span class="name">Log of Reciprocal</span><code>log_b(1/x) = -log_b(x)</code></div>
+<div class="formula"><span class="name">Equality Rule</span><code>If log_b(x) = log_b(y), then x = y</code></div>
+<div class="formula"><span class="name">Negative Log</span><code>-log_b(x) = log_b(1/x)</code></div>
+
+<div class="formula"><span class="name">Zero Exponent</span><code>a^0 = 1</code></div>
+<div class="formula"><span class="name">Product Power</span><code>a^m * a^n = a^(m+n)</code></div>
+<div class="formula"><span class="name">Quotient Power</span><code>a^m / a^n = a^(m-n)</code></div>
+<div class="formula"><span class="name">Power of Power</span><code>(a^m)^n = a^(mn)</code></div>
+<div class="formula"><span class="name">Negative Exponent</span><code>a^(-n) = 1 / a^n</code></div>
+<div class="formula"><span class="name">Fractional Exponent</span><code>a^(1/n) = n-th root of a</code></div>
+<div class="formula"><span class="name">Power of Product</span><code>(ab)^n = a^n * b^n</code></div>
+<div class="formula"><span class="name">Power of Quotient</span><code>(a/b)^n = a^n / b^n</code></div>
+
+<div class="formula"><span class="name">Base Power Rule</span><code>log_(b^k)(x) = (1/k) * log_b(x)</code></div>
+<div class="formula"><span class="name">Power-Base Rule</span><code>log_(b^k)(x^p) = (p/k) * log_b(x)</code></div>
+<div class="formula"><span class="name">Chain Rule (Log)</span><code>log_a(b) * log_b(c) = log_a(c)</code></div>
+<div class="formula"><span class="name">Reciprocal Base</span><code>log_(1/b)(x) = -log_b(x)</code></div>
+<div class="formula"><span class="name">Anti-log Form</span><code>If log_b(x) = y, then x = b^y</code></div>
+<div class="formula"><span class="name">ln(e)</span><code>ln(e) = 1</code></div>
+<div class="formula"><span class="name">ln(1)</span><code>ln(1) = 0</code></div>
+            <div class="formula"><span class="name">Arithmetic Sum (Sn)</span><code>n/2 [2a + (n-1)d]</code></div>
+            <div class="formula"><span class="name">Geometric Sum (Sn)</span><code>a(1 - r^n) / (1 - r)</code></div>
+        </div>
+    </section>
+
+</div>
+
+<footer>
+    <p>Maths with Gunajit &copy; 2026 | "Pure mathematics is, in its way, the poetry of logical ideas."</p>
+</footer>
+<script>
+function searchFormula() {
+    let input = document.getElementById('formulaSearch').value.toLowerCase();
+    let cards = document.getElementsByClassName('formula');
+
+    for (let i = 0; i < cards.length; i++) {
+        let name = cards[i].innerText.toLowerCase(); // পুরো কার্ডের টেক্সট সার্চ করবে
+        if (name.includes(input)) {
+            cards[i].style.display = "";
+        } else {
+            cards[i].style.display = "none";
+        }
+    }
+}
+</script>
+
+</body>
+</html>
+no no     
